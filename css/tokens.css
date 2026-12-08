@@ -36,13 +36,14 @@
   --color-text-on-dark: #ffffff;
   --color-text-on-dark-muted: rgba(255, 255, 255, 0.86);
 
-  /* Borders & Dividers */
+  /* Borders & Unified Strokes */
   --color-border-subtle: #d5e0ec;
-  --color-border-glass: rgba(255, 255, 255, 0.3);
+  --color-border-glass: rgba(255, 255, 255, 0.28);
+  --blur-glass: blur(10px);
 
   /* Typography */
-  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-display: 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-sans: 'SVN-Gilroy', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'SVN-Gilroy', system-ui, -apple-system, sans-serif;
 
   /* Spacing Scale */
   --space-section-y: 3rem;      /* 48px Mobile */

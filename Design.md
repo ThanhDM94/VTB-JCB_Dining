@@ -34,8 +34,10 @@ Tài liệu quy chuẩn hệ thống thiết kế (**Design System**) cho websit
 
 ## 3. Hệ thống chữ viết (Typography)
 
-- **Font chính:** `'Be Vietnam Pro', system-ui, -apple-system, sans-serif` (hỗ trợ hoàn hảo dấu tiếng Việt, hiện đại, sắc nét trên cả Mobile và Desktop).
-- **Font nhấn (Display / Hero):** `'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif`.
+- **Font chính:** `'SVN-Gilroy', system-ui, -apple-system, sans-serif` (bộ font thương hiệu cục bộ tại `assets/fonts/`, hỗ trợ hoàn hảo tiếng Việt với đầy đủ các weight 400–800).
+- **Font nhấn (Display / Hero):** `'SVN-Gilroy', system-ui, sans-serif`.
+- **Hiệu ứng kính mờ (Glassmorphism Blur):** Đồng nhất `--blur-glass: blur(10px)` cho toàn bộ thành phần kính (trừ thanh menu Header không dùng blur).
+- **Màu viền (Stroke):** Đồng nhất `--color-border-subtle` (`#D5E0EC` ở Light Mode / `#233349` ở Dark Mode) và `--color-border-glass` (`rgba(255, 255, 255, 0.28)`).
 
 | Cấp độ | Mobile (`< 768px`) | Tablet (`>= 768px`) | Desktop (`>= 992px`) | Weight | Line-height |
 |---|---|---|---|---|---|
