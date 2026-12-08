@@ -1,0 +1,114 @@
+/* ==========================================================================
+   VietinBank - JCB Dining | Design Tokens (Mobile-First)
+   Synchronized with Design.md
+   ========================================================================== */
+
+:root {
+  /* Brand & Accent Colors (VietinBank PREMIUM Key Visual: C100 M35 Y0 K75 & C15 M40 Y35 K0) */
+  --color-navy-950: #041d36;
+  --color-navy-900: #06294a;
+  --color-navy-800: #09355e;
+  --color-navy-700: #0b467a;
+  --color-navy-600: #115896;
+
+  --color-rose-gold-500: #d6a195;
+  --color-rose-gold-600: #c48a7d;
+  --color-rose-gold-700: #a87166;
+  --color-rose-gold-100: #f6e7e4;
+
+  --gradient-rose-gold: linear-gradient(135deg, #ebc2b7 0%, #d6a195 52%, #ae786d 100%);
+  --gradient-premium-kv: radial-gradient(circle at 0% 100%, rgba(214, 161, 149, 0.24) 0%, transparent 44%),
+    radial-gradient(circle at 100% 0%, rgba(17, 88, 150, 0.42) 0%, transparent 48%),
+    linear-gradient(135deg, #04162c 0%, #062547 55%, #093463 100%);
+
+  /* Surfaces & Backgrounds (High-Contrast Alternating Rhythm) */
+  --color-ice-100: #e2effb;
+  --color-ice-200: #cfe2f5;
+  --color-bg-light: #edf2f7;
+  --color-bg-pearl: #f4f7fa;
+  --color-bg-white: #ffffff;
+  --color-bg-glass: rgba(8, 18, 32, 0.72);
+
+  /* Text Colors (WCAG AA+ Contrast) */
+  --color-text-primary: #0b192c;
+  --color-text-secondary: #3d4e63;
+  --color-text-muted: #5c6e84;
+  --color-text-on-dark: #ffffff;
+  --color-text-on-dark-muted: rgba(255, 255, 255, 0.86);
+
+  /* Borders & Dividers */
+  --color-border-subtle: #d5e0ec;
+  --color-border-glass: rgba(255, 255, 255, 0.3);
+
+  /* Typography */
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
+
+  /* Spacing Scale */
+  --space-section-y: 3rem;      /* 48px Mobile */
+  --space-card-pad: 1.25rem;    /* 20px Mobile */
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 8px 24px rgba(0, 40, 78, 0.06);
+  --shadow-card-hover: 0 14px 32px rgba(0, 40, 78, 0.12);
+  --shadow-floating: 0 18px 40px rgba(0, 40, 78, 0.18);
+
+  /* Transitions */
+  --transition-base: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Bootstrap Grid Standard: Mobile = 4 columns */
+  --bs-columns: 4;
+  --bs-gutter-x: 1rem;
+  --bs-gutter-y: 1rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --space-section-y: 4rem;    /* 64px Tablet */
+    --space-card-pad: 1.5rem;
+    /* Bootstrap Grid Standard: Tablet = 8 columns */
+    --bs-columns: 8;
+    --bs-gutter-x: 1.25rem;
+    --bs-gutter-y: 1.25rem;
+  }
+}
+
+@media (min-width: 992px) {
+  :root {
+    --space-section-y: 6rem;    /* 96px Desktop (120%) */
+    --space-card-pad: 1.75rem;
+    /* Bootstrap Grid Standard: Desktop = 12 columns */
+    --bs-columns: 12;
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 1.5rem;
+  }
+}
+
+/* ==========================================================================
+   Dark Mode Theme Tokens ([data-theme="dark"])
+   ========================================================================== */
+[data-theme="dark"] {
+  --color-bg-white: #0f1724;
+  --color-bg-light: #0a101a;
+  --color-bg-pearl: #131d2d;
+  --color-ice-100: #16263b;
+  --color-ice-200: #1a2d47;
+
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #b8c4d4;
+  --color-text-muted: #8b9bb0;
+
+  --color-border-subtle: #233349;
+  --color-accent-link: #7cc0ff;
+
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.36);
+  --shadow-card-hover: 0 16px 36px rgba(0, 0, 0, 0.52);
+  --shadow-floating: 0 20px 44px rgba(0, 0, 0, 0.6);
+}
