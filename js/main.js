@@ -251,9 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const savedTheme = localStorage.getItem('vtb-jcb-theme');
-  if (savedTheme === 'dark' || savedTheme === 'light') {
-    applyTheme(savedTheme);
-  }
+  applyTheme(savedTheme === 'light' ? 'light' : 'dark');
 
   themeToggleBtns.forEach((btn) => {
     btn.addEventListener('click', () => {

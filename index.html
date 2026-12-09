@@ -15,7 +15,7 @@
   <script>
     (function () {
       var saved = localStorage.getItem('vtb-jcb-theme');
-      if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      if (saved !== 'light') document.documentElement.setAttribute('data-theme', 'dark');
     })();
   </script>
 </head>
@@ -154,7 +154,7 @@
       <div class="container hero-section__content">
         <div class="ds-grid align-items-end">
           <div class="ds-col-half">
-            <p class="hero-eyebrow hero-reveal hero-reveal--1" style="color: #7ed3f7;">◆ VIETINBANK JCB DINING • ĐẶC QUYỀN THƯỢNG LƯU</p>
+            <p class="hero-eyebrow hero-reveal hero-reveal--1">◆ VIETINBANK JCB DINING • ĐẶC QUYỀN THƯỢNG LƯU</p>
             <h1 class="hero-title hero-reveal hero-reveal--2">
               Trọn vị ẩm thực,<br />
               <span class="text-shimmer">sẻ chia khoảnh khắc</span>
@@ -625,11 +625,6 @@
       <img src="assets/images/blossom-pattern.png" alt="" class="footer-pattern-left" aria-hidden="true" />
       <img src="assets/images/blossom-pattern.png" alt="" class="footer-pattern-right" aria-hidden="true" />
       <div class="container position-relative">
-        <div class="footer-eligibility-box">
-          <p><strong>Đối tượng áp dụng:</strong> Chủ thẻ tín dụng quốc tế <strong>VietinBank JCB Ultimate SaviY</strong></p>
-          <p>Chương trình chính thức có hiệu lực từ 01/11/2026 đến hết 31/12/2027</p>
-        </div>
-
         <div class="mb-3 d-flex justify-content-center">
           <img src="assets/images/vietinbank-premium-logo.png" alt="VietinBank PREMIUM" width="165" height="60" style="height: 52px; width: auto;" loading="lazy" />
         </div>
