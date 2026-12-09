@@ -107,7 +107,7 @@
   --color-text-muted: #94a3b8;
 
   --color-border-subtle: rgba(255, 255, 255, 0.14);
-  --color-accent-link: #8ec8ff;
+  --color-accent-link: var(--color-rose-gold-500);
 
   --shadow-card: 0 12px 32px rgba(2, 8, 18, 0.45);
   --shadow-card-hover: 0 18px 42px rgba(2, 8, 18, 0.65);

@@ -1902,7 +1902,7 @@ a {
 [data-theme="dark"] .restaurant-card__tag,
 [data-theme="dark"] .step-item__num {
   background-color: var(--color-ice-100);
-  color: #8ec8ff;
+  color: var(--color-rose-gold-500);
 }
 
 [data-theme="dark"] .restaurant-card:hover .restaurant-card__title {
