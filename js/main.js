@@ -17,17 +17,34 @@ document.addEventListener('DOMContentLoaded', () => {
   let isExpanded = false;
   const INITIAL_LIMIT = 8;
 
-  // 1. Sticky Header Scroll Effect
+  // 1. Sticky Header & Back-to-Top Scroll Effect
+  const backToTopBtn = document.getElementById('backToTopBtn');
   const handleScroll = () => {
-    if (!header) return;
-    if (window.scrollY > 40) {
-      header.classList.add('is-scrolled');
-    } else {
-      header.classList.remove('is-scrolled');
+    if (header) {
+      header.classList.toggle('is-scrolled', window.scrollY > 40);
+    }
+    if (backToTopBtn) {
+      backToTopBtn.classList.toggle('is-visible', window.scrollY > 400);
     }
   };
   window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll();
+
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 1b. Floating Concierge Stack Toggle
+  const floatingStack = document.getElementById('floatingStack');
+  const floatingToggleBtn = document.getElementById('floatingToggleBtn');
+  if (floatingStack && floatingToggleBtn) {
+    floatingToggleBtn.addEventListener('click', () => {
+      const open = floatingStack.classList.toggle('is-open');
+      floatingToggleBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
 
   // 2. Render Restaurant Cards (Mobile-first 4-grid -> Tablet 8-grid -> Desktop 12-grid)
   const renderRestaurants = () => {
@@ -141,14 +158,52 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 7. 24/7 Concierge Contact Form (Populate Restaurant Dropdown + Validation)
+  // 7. 24/7 Concierge Contact Form (Populate Restaurant Dropdown + Directory Table + Validation)
   const restaurantSelect = document.getElementById('contactRestaurant');
+  const directoryTableBody = document.getElementById('directoryTableBody');
+  const directoryModalEl = document.getElementById('restaurantListModal');
+
   if (restaurantSelect && restaurants.length) {
     restaurants.forEach((item) => {
       const option = document.createElement('option');
       option.value = item.name;
       option.textContent = `${item.name} (${item.city})`;
       restaurantSelect.appendChild(option);
+    });
+  }
+
+  if (directoryTableBody && restaurants.length) {
+    directoryTableBody.innerHTML = restaurants
+      .map(
+        (item, idx) => `
+      <tr>
+        <td class="text-center fw-semibold">${idx + 1}</td>
+        <td>
+          <div class="fw-bold">${item.name}</div>
+          <div class="small text-secondary">${item.address}</div>
+        </td>
+        <td><span class="badge bg-primary-subtle text-primary">${item.city}</span></td>
+        <td class="small">${item.hours}</td>
+        <td class="text-end">
+          <button type="button" class="btn btn-sm btn-outline-primary js-pick-restaurant" data-name="${item.name}" data-city="${item.city}">
+            Chọn
+          </button>
+        </td>
+      </tr>
+    `
+      )
+      .join('');
+
+    directoryTableBody.addEventListener('click', (event) => {
+      const pickBtn = event.target.closest('.js-pick-restaurant');
+      if (!pickBtn) return;
+      if (restaurantSelect) restaurantSelect.value = pickBtn.dataset.name || '';
+      const regionSelect = document.getElementById('contactRegion');
+      if (regionSelect && pickBtn.dataset.city) regionSelect.value = pickBtn.dataset.city;
+      if (directoryModalEl) {
+        const inst = bootstrap.Modal.getInstance(directoryModalEl);
+        if (inst) inst.hide();
+      }
     });
   }
 

@@ -53,6 +53,14 @@
         </nav>
 
         <div class="d-flex align-items-center gap-2">
+          <a href="#lien-he" class="btn-header-cta">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+              <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+            </svg>
+            <span>Tư vấn / Đặt bàn</span>
+          </a>
+
           <button
             type="button"
             id="themeToggleBtn"
@@ -78,7 +86,10 @@
           </button>
 
           <div class="lang-switch" role="group" aria-label="Chọn ngôn ngữ">
-            <button type="button" class="lang-switch__btn is-active" data-lang="vi" aria-label="Tiếng Việt">VI</button>
+            <button type="button" class="lang-switch__btn is-active" data-lang="vi" aria-label="Tiếng Việt">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#DA251D"/><polygon points="12,6 13.8,10.8 18.8,10.8 14.8,13.8 16.3,18.6 12,15.6 7.7,18.6 9.2,13.8 5.2,10.8 10.2,10.8" fill="#FFFF00"/></svg>
+              <span>VI</span>
+            </button>
             <button type="button" class="lang-switch__btn" data-lang="en" aria-label="English">EN</button>
           </div>
 
@@ -354,7 +365,12 @@
                     </select>
                   </div>
                   <div class="col-12 col-md-6">
-                    <label for="contactRestaurant" class="form-label">Chọn nhà hàng</label>
+                    <div class="d-flex align-items-center justify-content-between mb-1">
+                      <label for="contactRestaurant" class="form-label mb-0">Chọn nhà hàng</label>
+                      <button type="button" class="btn-directory-pill" data-bs-toggle="modal" data-bs-target="#restaurantListModal">
+                        Xem danh sách
+                      </button>
+                    </div>
                     <select id="contactRestaurant" class="form-select">
                       <option value="">Chọn nhà hàng</option>
                     </select>
@@ -467,6 +483,11 @@
       <img src="assets/images/blossom-pattern.png" alt="" class="footer-pattern-left" aria-hidden="true" />
       <img src="assets/images/blossom-pattern.png" alt="" class="footer-pattern-right" aria-hidden="true" />
       <div class="container position-relative">
+        <div class="footer-eligibility-box">
+          <p><strong>Đối tượng áp dụng:</strong> Chủ thẻ tín dụng quốc tế <strong>VietinBank JCB Ultimate SaviY</strong></p>
+          <p>Chương trình chính thức có hiệu lực từ 01/11/2026 đến hết 31/12/2027</p>
+        </div>
+
         <div class="mb-3 d-flex justify-content-center">
           <svg width="176" height="44" viewBox="0 0 200 50" fill="none" aria-label="VietinBank Premium">
             <text x="0" y="30" fill="url(#vtbRoseGoldGrad)" font-family="'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5">VietinBank</text>
@@ -494,10 +515,10 @@
           <p class="mb-0" style="max-width: 920px;">
             Chương trình được vận hành bởi <a href="https://linkcaregroup.com" target="_blank" rel="noopener noreferrer">LinkCare Group</a> - đơn vị chuyên tư vấn, cung cấp và quản lý các giải pháp Concierge, Healthcare, Education và Lifestyle Services cho hệ sinh thái khách hàng cao cấp của các ngân hàng, tổ chức tài chính và doanh nghiệp hàng đầu tại Việt Nam.
           </p>
-          <div class="d-flex align-items-center gap-3 flex-shrink-0">
-            <img src="assets/images/social-1.png" alt="Kênh kết nối 1" width="28" height="28" />
-            <img src="assets/images/social-2.png" alt="Kênh kết nối 2" width="28" height="28" />
-            <img src="assets/images/social-3.png" alt="Kênh kết nối 3" width="28" height="28" />
+          <div class="d-flex align-items-center gap-2 flex-shrink-0">
+            <a href="viber://chat?number=%2B84909616502" class="footer-social-circle" aria-label="Viber Tổng đài Đặc quyền">VB</a>
+            <a href="https://wa.me/84909616502" target="_blank" rel="noopener noreferrer" class="footer-social-circle" aria-label="WhatsApp Tổng đài Đặc quyền">WA</a>
+            <a href="https://zalo.me/0909616502" target="_blank" rel="noopener noreferrer" class="footer-social-circle" aria-label="Zalo Tổng đài Đặc quyền">ZL</a>
           </div>
         </div>
       </div>
@@ -505,6 +526,54 @@
 
     <div class="blossom-strip" aria-hidden="true"></div>
   </footer>
+
+  <!-- Quick Restaurant Directory Modal -->
+  <div class="modal fade" id="restaurantListModal" tabindex="-1" aria-labelledby="restaurantListModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-4 border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="restaurantListModalLabel">Danh sách Nhà hàng Áp dụng</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th class="text-center" style="width: 52px;">STT</th>
+                  <th>Nhà hàng &amp; Địa chỉ</th>
+                  <th>Thành phố</th>
+                  <th>Giờ mở cửa</th>
+                  <th class="text-end">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="directoryTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Concierge 24/7 & Back to Top -->
+  <div id="floatingStack" class="floating-stack">
+    <div class="floating-channels" aria-label="Kênh hỗ trợ nhanh">
+      <a href="https://zalo.me/0909616502" target="_blank" rel="noopener noreferrer" class="floating-btn" aria-label="Chat Zalo 0909 616 502">Zalo</a>
+      <a href="https://wa.me/84909616502" target="_blank" rel="noopener noreferrer" class="floating-btn" aria-label="Chat WhatsApp">WA</a>
+      <a href="viber://chat?number=%2B84909616502" class="floating-btn" aria-label="Chat Viber">VB</a>
+    </div>
+    <button type="button" id="floatingToggleBtn" class="floating-btn floating-btn--primary" aria-expanded="false" aria-label="Mở kênh hỗ trợ nhanh Concierge 24/7">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+      </svg>
+    </button>
+    <button type="button" id="backToTopBtn" class="floating-btn floating-btn--top" aria-label="Lên đầu trang">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  </div>
 
   <!-- Terms Modal -->
   <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
