@@ -1023,7 +1023,7 @@ a {
   overflow: hidden;
   background: #012f54;
   color: #ffffff;
-  padding: 2.75rem 0;
+  padding: 48px 0;
 }
 
 .transparency-banner__pattern {
@@ -1163,12 +1163,6 @@ a {
 @media (min-width: 768px) {
   .transparency-banner__title {
     font-size: 1.625rem;
-  }
-}
-
-@media (min-width: 992px) {
-  .transparency-banner {
-    padding: 3.3rem 0;
   }
 }
 
