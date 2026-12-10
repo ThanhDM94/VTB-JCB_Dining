@@ -71,6 +71,9 @@ Website sử dụng Bootstrap 5.3 kết hợp tùy biến biến CSS lưới `--
 - `.ds-col-quarter`: Mobile `span 4` (100% — 1 card/hàng), Tablet `span 4` (50% — 2 card/hàng), Desktop `span 3` (25% — 4 card/hàng, gap `24px`).
 - `.ds-col-faq-main`: Mobile `span 4`, Tablet `span 5`, Desktop `span 8`.
 - `.ds-col-faq-side`: Mobile `span 4`, Tablet `span 3`, Desktop `span 4`.
+- `.ds-col-terms-main` / `.ds-col-terms-cta`: Mobile `span 4` / `span 4`, Tablet `span 5` / `span 3`, Desktop `span 9` / `span 3`.
+- `.ds-col-footer-left` / `.ds-col-footer-right`: Mobile `span 4` / `span 4`, Tablet `span 5` / `span 3`, Desktop `span 7` / `span 5`.
+- `.ds-col-linkcare-text` / `.ds-col-linkcare-social`: Mobile `span 4` / `span 4`, Tablet `span 6` / `span 2`, Desktop `span 10` / `span 2`.
 
 ---
 
