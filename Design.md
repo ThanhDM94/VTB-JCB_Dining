@@ -69,12 +69,12 @@ Website sử dụng Bootstrap 5.3 kết hợp tùy biến biến CSS lưới `--
 - `.ds-col-half`: Mobile `span 4` (100%), Tablet `span 4` (50%), Desktop `span 6` (50%).
 - `.ds-col-third`: Mobile `span 4` (100%), Tablet `span 4` (50%), Desktop `span 4` (33.33%).
 - `.ds-col-quarter`: Mobile `span 4` (100% — 1 card/hàng), Tablet `span 4` (50% — 2 card/hàng), Desktop `span 3` (25% — 4 card/hàng, gap `24px`).
-- `.ds-col-hero-title` / `.ds-col-hero-content`: Mobile `span 4`, Tablet `span 4`, Desktop `1 / span 5` (5 cột) & `9 / span 4` (4 cột).
-- `.ds-col-steps-media` / `.ds-col-steps-content`: Mobile `span 4`, Tablet `span 4`, Desktop `1 / span 5` (5 cột) & `8 / span 5` (5 cột).
-- `.ds-col-faq-main` / `.ds-col-faq-side`: Mobile `span 4`, Tablet `span 5` / `span 3`, Desktop `1 / span 5` (5 cột) & `9 / span 4` (4 cột).
-- `.ds-col-terms-main` / `.ds-col-terms-cta`: Mobile `span 4` / `span 4`, Tablet `span 5` / `span 3`, Desktop `1 / span 5` (5 cột) & `10 / span 3`.
-- `.ds-col-footer-left` / `.ds-col-footer-right`: Mobile `span 4` / `span 4`, Tablet `span 5` / `span 3`, Desktop `1 / span 5` (5 cột) & `8 / span 5` (5 cột).
-- `.ds-col-linkcare-text` / `.ds-col-linkcare-social`: Mobile `span 4` / `span 4`, Tablet `span 6` / `span 2`, Desktop `1 / span 4` (4 cột) & `11 / span 2`.
+- `.ds-col-hero-title` / `.ds-col-hero-content`: Mobile `span 4`, Tablet `span 4`, Desktop `1 / span 4` (4 cột) & `7 / span 6` (6 cột).
+- `.ds-col-steps-media` / `.ds-col-steps-content`: Mobile `span 4`, Tablet `span 4`, Desktop `1 / span 5` (5 cột) & `7 / span 6` (6 cột).
+- `.ds-col-faq-main` / `.ds-col-faq-side`: Mobile `span 4`, Tablet `span 5` / `span 3`, Desktop `1 / span 8` (8 cột) & `10 / span 3` (3 cột).
+- `.ds-col-terms-main` / `.ds-col-terms-cta`: Mobile `span 4` / `span 4`, Tablet `span 5` / `span 3`, Desktop `1 / span 6` (6 cột) & `10 / span 3`.
+- `.ds-col-footer-left` / `.ds-col-footer-right`: Mobile `span 4` / `span 4`, Tablet `span 5` / `span 3`, Desktop `1 / span 6` (6 cột) & `8 / span 5` (5 cột).
+- `.ds-col-linkcare-text` / `.ds-col-linkcare-social`: Mobile `span 4` / `span 4`, Tablet `span 6` / `span 2`, Desktop `1 / span 6` (6 cột) & `11 / span 2`.
 
 ---
 

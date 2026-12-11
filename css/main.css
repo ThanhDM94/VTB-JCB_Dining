@@ -104,37 +104,37 @@ a {
     grid-column: span 3; /* Desktop 12-grid: 4 columns */
   }
   .ds-col-hero-title {
-    grid-column: 1 / span 5; /* Hero Title: 5 columns */
+    grid-column: 1 / span 4; /* Hero Title: 4 columns */
   }
   .ds-col-hero-content {
-    grid-column: 9 / span 4; /* Hero Content: 4 columns */
+    grid-column: 7 / span 6; /* Hero Content: 6 columns */
   }
   .ds-col-steps-media {
     grid-column: 1 / span 5; /* Steps Image: 5 columns */
   }
   .ds-col-steps-content {
-    grid-column: 8 / span 5; /* Steps Content: 5 columns */
+    grid-column: 7 / span 6; /* Steps Content: 6 columns */
   }
   .ds-col-faq-main {
-    grid-column: 1 / span 5; /* FAQ Content: 5 columns */
+    grid-column: 1 / span 8; /* FAQ Content: 8 columns */
   }
   .ds-col-faq-side {
-    grid-column: 9 / span 4; /* FAQ Card: 4 columns */
+    grid-column: 10 / span 3; /* FAQ Card: 3 columns */
   }
   .ds-col-terms-main {
-    grid-column: 1 / span 5; /* Terms Content: 5 columns */
+    grid-column: 1 / span 6; /* Terms Content: 6 columns */
   }
   .ds-col-terms-cta {
     grid-column: 10 / span 3; /* Terms CTA: 3 columns */
   }
   .ds-col-footer-left {
-    grid-column: 1 / span 5; /* Footer Left: 5 columns */
+    grid-column: 1 / span 6; /* Footer Left: 6 columns */
   }
   .ds-col-footer-right {
     grid-column: 8 / span 5; /* Footer Right: 5 columns */
   }
   .ds-col-linkcare-text {
-    grid-column: 1 / span 4; /* LinkCare Copy: 4 columns */
+    grid-column: 1 / span 6; /* LinkCare Copy: 6 columns */
   }
   .ds-col-linkcare-social {
     grid-column: 11 / span 2; /* LinkCare Social: 2 columns */
