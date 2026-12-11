@@ -1,6 +1,6 @@
 /**
  * VietinBank - JCB Dining | Main Interactive Script
- * Handles header scroll state, restaurant filtering, show more, modals & 24/7 contact form
+ * Handles header scroll state, restaurant filtering, show more, theme toggle & 24/7 contact form
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -67,6 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
               alt="${item.name}"
               class="restaurant-card__img"
               loading="lazy"
+              decoding="async"
             />
             <span class="restaurant-card__location">${item.city}</span>
           </div>
@@ -125,28 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 5. Restaurant Detail Modal (Bootstrap 5 Modal)
-  const detailModalEl = document.getElementById('restaurantDetailModal');
-  const detailModal = detailModalEl ? new bootstrap.Modal(detailModalEl) : null;
-
-  document.addEventListener('click', (event) => {
-    const trigger = event.target.closest('.js-restaurant-detail');
-    if (!trigger || !detailModal) return;
-
-    const item = restaurants.find((r) => r.id === trigger.dataset.id);
-    if (!item) return;
-
-    document.getElementById('modalRestaurantTitle').textContent = item.name;
-    document.getElementById('modalRestaurantCity').textContent = `${item.city} • ${item.category}`;
-    document.getElementById('modalRestaurantAddress').textContent = item.address;
-    document.getElementById('modalRestaurantPrivilege').textContent = item.privilegeDetail;
-    document.getElementById('modalRestaurantHours').textContent = item.hours;
-    document.getElementById('modalRestaurantHotline').textContent = item.hotline;
-
-    detailModal.show();
-  });
-
-  // 6. Close Mobile Offcanvas on Anchor Click
+  // 5. Close Mobile Offcanvas on Anchor Click
   const offcanvasEl = document.getElementById('mobileNavDrawer');
   if (offcanvasEl) {
     const offcanvasLinks = offcanvasEl.querySelectorAll('a[href^="#"]');
@@ -158,10 +138,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 7. 24/7 Concierge Contact Form (Populate Restaurant Dropdown + Directory Table + Validation)
+  // 6. 24/7 Concierge Contact Form (Populate Restaurant Dropdown + Validation)
   const restaurantSelect = document.getElementById('contactRestaurant');
-  const directoryTableBody = document.getElementById('directoryTableBody');
-  const directoryModalEl = document.getElementById('restaurantListModal');
 
   if (restaurantSelect && restaurants.length) {
     restaurants.forEach((item) => {
@@ -169,41 +147,6 @@ document.addEventListener('DOMContentLoaded', () => {
       option.value = item.name;
       option.textContent = `${item.name} (${item.city})`;
       restaurantSelect.appendChild(option);
-    });
-  }
-
-  if (directoryTableBody && restaurants.length) {
-    directoryTableBody.innerHTML = restaurants
-      .map(
-        (item, idx) => `
-      <tr>
-        <td class="text-center fw-semibold">${idx + 1}</td>
-        <td>
-          <div class="fw-bold">${item.name}</div>
-          <div class="small text-secondary">${item.address}</div>
-        </td>
-        <td><span class="badge bg-primary-subtle text-primary">${item.city}</span></td>
-        <td class="small">${item.hours}</td>
-        <td class="text-end">
-          <button type="button" class="btn btn-sm btn-outline-primary js-pick-restaurant" data-name="${item.name}" data-city="${item.city}">
-            Chọn
-          </button>
-        </td>
-      </tr>
-    `
-      )
-      .join('');
-
-    directoryTableBody.addEventListener('click', (event) => {
-      const pickBtn = event.target.closest('.js-pick-restaurant');
-      if (!pickBtn) return;
-      if (restaurantSelect) restaurantSelect.value = pickBtn.dataset.name || '';
-      const regionSelect = document.getElementById('contactRegion');
-      if (regionSelect && pickBtn.dataset.city) regionSelect.value = pickBtn.dataset.city;
-      if (directoryModalEl) {
-        const inst = bootstrap.Modal.getInstance(directoryModalEl);
-        if (inst) inst.hide();
-      }
     });
   }
 

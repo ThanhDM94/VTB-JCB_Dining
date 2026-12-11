@@ -29,6 +29,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.title = `${currentRestaurant.name} | VietinBank – JCB Dining`;
 
+  // Update dynamic SEO meta tags & Restaurant JSON-LD
+  const metaDesc = document.querySelector('meta[name="description"]');
+  const seoDesc = `${currentRestaurant.name} (${currentRestaurant.city}) – ${currentRestaurant.shortDesc} Đặc quyền ẩm thực VietinBank JCB Ultimate SaviY.`;
+  if (metaDesc) metaDesc.setAttribute('content', seoDesc);
+
+  const ogTitle = document.querySelector('meta[property="og:title"]');
+  if (ogTitle) ogTitle.setAttribute('content', document.title);
+  const ogDesc = document.querySelector('meta[property="og:description"]');
+  if (ogDesc) ogDesc.setAttribute('content', seoDesc);
+
+  const ldScript = document.getElementById('restaurantJsonLd');
+  if (ldScript) {
+    ldScript.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Restaurant',
+      name: currentRestaurant.name,
+      description: currentRestaurant.privilegeDetail || currentRestaurant.shortDesc,
+      servesCuisine: currentRestaurant.category,
+      telephone: currentRestaurant.hotline || '028 7103 8848',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: currentRestaurant.address,
+        addressLocality: currentRestaurant.city,
+        addressCountry: 'VN',
+      },
+      image: `https://vtb-jcb-dining.vercel.app/${currentRestaurant.image}`,
+      url: `https://vtb-jcb-dining.vercel.app/restaurant-detail?id=${encodeURIComponent(currentRestaurant.id)}`,
+    });
+  }
+
   if (bookNowBtn) {
     bookNowBtn.addEventListener('click', () => {
       if (contactRestaurantSelect) {
@@ -86,6 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
               alt="${item.name}"
               class="restaurant-card__img"
               loading="lazy"
+              decoding="async"
             />
             <span class="restaurant-card__location">${item.city}</span>
           </div>
@@ -97,7 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
               href="restaurant-detail.html?id=${encodeURIComponent(item.id)}"
               class="btn-rose-gold w-100 restaurant-card__cta"
             >
-              <span>Đặt bàn</span>
+              <span>Xem chi tiết</span>
               <span class="restaurant-card__cta-arrow" aria-hidden="true">&rarr;</span>
             </a>
           </div>

@@ -3,9 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Chi tiết nhà hàng áp dụng đặc quyền ẩm thực VietinBank – JCB Dining dành cho chủ thẻ VietinBank JCB Ultimate SaviY." />
   <title>Chi tiết Nhà hàng | VietinBank – JCB Dining</title>
+  <meta name="description" content="Chi tiết nhà hàng áp dụng đặc quyền ẩm thực VietinBank – JCB Dining dành cho chủ thẻ VietinBank JCB Ultimate SaviY." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#041d36" />
+  <link rel="canonical" href="https://vtb-jcb-dining.vercel.app/restaurant-detail" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="VietinBank – JCB Dining" />
+  <meta property="og:title" content="Chi tiết Nhà hàng | VietinBank – JCB Dining" />
+  <meta property="og:description" content="Khám phá thực đơn set menu cao cấp và điều kiện đặt bàn đặc quyền VietinBank JCB Ultimate SaviY." />
+  <meta property="og:url" content="https://vtb-jcb-dining.vercel.app/restaurant-detail" />
+  <meta property="og:image" content="https://vtb-jcb-dining.vercel.app/assets/images/restaurant-interior.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chi tiết Nhà hàng | VietinBank – JCB Dining" />
+  <meta name="twitter:description" content="Khám phá thực đơn set menu cao cấp và điều kiện đặt bàn đặc quyền VietinBank JCB Ultimate SaviY." />
+  <meta name="twitter:image" content="https://vtb-jcb-dining.vercel.app/assets/images/restaurant-interior.png" />
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='18' fill='%23041d36'/%3E%3Cpath fill='%23d6a195' fill-rule='evenodd' d='M18 4a14 14 0 1 0 0 28 14 14 0 0 0 0-28zm-3.5 9h7v7h-7v-7z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+  <!-- Structured Data (JSON-LD: BreadcrumbList + Dynamic Restaurant) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://vtb-jcb-dining.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Nhà hàng áp dụng",
+          "item": "https://vtb-jcb-dining.vercel.app/#nha-hang"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chi tiết nhà hàng",
+          "item": "https://vtb-jcb-dining.vercel.app/restaurant-detail"
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json" id="restaurantJsonLd"></script>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
   <link rel="stylesheet" href="css/fonts.css" />
@@ -101,7 +150,7 @@
   <!-- Mobile Offcanvas Drawer -->
   <div class="offcanvas offcanvas-end offcanvas-navy" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
     <div class="offcanvas-header border-bottom border-white border-opacity-10">
-      <h5 class="offcanvas-title fw-bold" id="mobileNavDrawerLabel">VietinBank – JCB Dining</h5>
+      <p class="offcanvas-title fw-bold mb-0" id="mobileNavDrawerLabel">VietinBank – JCB Dining</p>
       <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Đóng menu"></button>
     </div>
     <div class="offcanvas-body d-flex flex-column justify-content-between">
@@ -231,7 +280,7 @@
                 <li><strong>Nhà hàng áp dụng mức chi tiêu tối thiểu</strong> từ 1.000.000 VNĐ++/khách đi cùng (áp dụng với khách từ 12 tuổi trở lên). Mức chi tiêu tối thiểu có thể thay đổi vào các dịp Lễ, Tết hoặc thời điểm đặc biệt theo chính sách của nhà hàng.</li>
                 <li><strong>Thời gian áp dụng:</strong> Từ 01/11/2026 đến hết 31/12/2027 hoặc đến khi hết ngân sách chương trình <em>(tùy điều kiện nào đến trước. (*) Không áp dụng các ngày Lễ, Tết theo quy định của nhà hàng)</em>.</li>
                 <li>Quý khách vẫn có thể hưởng các chương trình khuyến mại khác của VietinBank nếu đáp ứng thể lệ từng chương trình.</li>
-                <li>Chi tiết điều kiện và thể lệ được thể hiện tại: <a href="https://www.vietinbank.vn/vietinbank-jcb-ultimate-saviy-20-html" target="_blank" rel="noopener noreferrer" class="text-decoration-underline">https://www.vietinbank.vn/vietinbank-jcb-ultimate-saviy-20-html</a></li>
+                <li>Chi tiết điều kiện và thể lệ được thể hiện tại: <a href="https://www.vietinbank.vn/assets/01881a47-c588-499d-818f-3a1b1ebaeca7" target="_blank" rel="noopener noreferrer" class="text-decoration-underline">Thể lệ chương trình VietinBank JCB Ultimate SaviY</a></li>
               </ol>
             </div>
 
@@ -493,34 +542,6 @@
     <div class="blossom-strip" aria-hidden="true"></div>
   </footer>
 
-  <!-- Quick Restaurant Directory Modal -->
-  <div class="modal fade" id="restaurantListModal" tabindex="-1" aria-labelledby="restaurantListModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content rounded-4 border-0 shadow">
-        <div class="modal-header">
-          <h5 class="modal-title fw-bold" id="restaurantListModalLabel">Danh sách Nhà hàng Áp dụng</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
-        </div>
-        <div class="modal-body p-0">
-          <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
-              <thead class="table-light">
-                <tr>
-                  <th class="text-center" style="width: 52px;">STT</th>
-                  <th>Nhà hàng &amp; Địa chỉ</th>
-                  <th>Thành phố</th>
-                  <th>Giờ mở cửa</th>
-                  <th class="text-end">Thao tác</th>
-                </tr>
-              </thead>
-              <tbody id="directoryTableBody"></tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Floating Concierge 24/7 & Back to Top -->
   <div id="floatingStack" class="floating-stack">
     <div class="floating-channels" aria-label="Kênh hỗ trợ nhanh">
@@ -541,31 +562,9 @@
     </button>
   </div>
 
-  <!-- Terms Modal -->
-  <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content rounded-4 border-0 shadow">
-        <div class="modal-header">
-          <h5 class="modal-title fw-bold" id="termsModalLabel">Điều khoản &amp; Thể lệ Chương trình</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
-        </div>
-        <div class="modal-body small text-secondary">
-          <ul class="ps-3 mb-0 d-flex flex-column gap-2">
-            <li>Áp dụng cho chủ thẻ tín dụng quốc tế <strong>VietinBank JCB Ultimate SaviY</strong> từ 01/11/2026 đến hết 31/12/2027.</li>
-            <li>Đặt bàn trước tối thiểu 24 giờ qua Tổng đài Đặc quyền 24/7 (<strong>028 7103 8848 – nhánh 2</strong>) hoặc Zalo/Viber/WhatsApp <strong>0909 616 502</strong>.</li>
-            <li>Mỗi khách hàng nhận tối đa 01 quà tặng trong suốt chương trình, không quy đổi thành tiền mặt và không cộng gộp với khuyến mãi khác.</li>
-          </ul>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Đã hiểu</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/detail.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/detail.js"></script>
 </body>
 </html>

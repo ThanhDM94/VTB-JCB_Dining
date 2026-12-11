@@ -301,25 +301,6 @@ a {
   font-weight: 700;
 }
 
-.brand-logo__text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.1;
-}
-
-.brand-logo__name {
-  font-size: 1.0625rem;
-  letter-spacing: -0.01em;
-}
-
-.brand-logo__sub {
-  font-size: 0.6875rem;
-  font-weight: 500;
-  color: var(--color-rose-gold-500);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
 .nav-desktop {
   display: none;
 }
@@ -928,21 +909,6 @@ a {
   box-shadow: var(--shadow-card);
 }
 
-.step-item__num {
-  flex: 0 0 auto;
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-sm);
-  background-color: var(--color-ice-100);
-  color: var(--color-navy-900);
-  font-family: var(--font-display);
-  font-size: 0.875rem;
-  font-weight: 700;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .step-item__title {
   font-size: 1rem;
   font-weight: 700;
@@ -1009,50 +975,6 @@ a {
   transform: rotate(0deg) scale(1.02);
 }
 
-/* Bespoke CSS/SVG JCB Ultimate Savy Vertical Card */
-.savy-card {
-  position: relative;
-  width: 224px;
-  height: 352px;
-  border-radius: 18px;
-  padding: 1.5rem 1.375rem;
-  background: linear-gradient(155deg, #0b3c70 0%, #032245 58%, #02162f 100%);
-  color: #ffffff;
-  box-shadow: var(--shadow-floating);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  overflow: hidden;
-  transform: rotate(3deg);
-  transition: transform var(--transition-base);
-}
-
-.savy-card:hover {
-  transform: rotate(0deg) translateY(-4px);
-}
-
-.savy-card::before {
-  content: '';
-  position: absolute;
-  inset: -40%;
-  background: radial-gradient(circle at 80% 20%, rgba(216, 168, 160, 0.22), transparent 52%),
-              radial-gradient(circle at 20% 80%, rgba(0, 92, 169, 0.35), transparent 55%);
-  pointer-events: none;
-}
-
-.savy-card__chip {
-  width: 44px;
-  height: 34px;
-  border-radius: 6px;
-  background: linear-gradient(135deg, #e5e9ef 0%, #aeb7c2 50%, #eef2f7 100%);
-  border: 1px solid rgba(255, 255, 255, 0.45);
-}
-
-.savy-card__title {
-  font-family: var(--font-display);
-  letter-spacing: 0.02em;
-}
-
 /* --------------------------------------------------------------------------
    Section 6: Transparency Dark Navy Banner
    -------------------------------------------------------------------------- */
@@ -1076,37 +998,6 @@ a {
   background: #012f54;
   color: #ffffff;
   padding: 48px 0;
-}
-
-.transparency-banner__pattern {
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 100%;
-  width: 320px;
-  object-fit: cover;
-  opacity: 0.28;
-  pointer-events: none;
-}
-
-.footer-pattern-left,
-.footer-pattern-right {
-  position: absolute;
-  top: 0;
-  height: 100%;
-  width: 300px;
-  object-fit: cover;
-  opacity: 0.16;
-  pointer-events: none;
-}
-
-.footer-pattern-left {
-  left: 0;
-}
-
-.footer-pattern-right {
-  right: 0;
-  transform: scaleX(-1);
 }
 
 .linkcare-bar {
@@ -1428,34 +1319,6 @@ a {
   margin-bottom: 24px;
 }
 
-.contact-form-tabs {
-  display: flex;
-  justify-content: center;
-  gap: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.contact-form-tab {
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid transparent;
-  padding: 0.25rem 0;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.85);
-  cursor: pointer;
-  transition: color var(--transition-base), border-color var(--transition-base);
-}
-
-.contact-form-tab.is-active {
-  color: var(--color-rose-gold-500);
-  border-bottom-color: var(--color-rose-gold-500);
-}
-
-.contact-form-tab:hover {
-  color: var(--color-rose-gold-500);
-}
-
 .contact-card--form .contact-form .form-label {
   display: block;
   color: #ffffff;
@@ -1668,16 +1531,6 @@ a {
   overflow: hidden;
 }
 
-.concierge-watermark {
-  position: absolute;
-  right: -24px;
-  bottom: -24px;
-  width: 180px;
-  height: 180px;
-  color: rgba(0, 75, 141, 0.05);
-  pointer-events: none;
-}
-
 /* --------------------------------------------------------------------------
    Section 8: Footer
    -------------------------------------------------------------------------- */
@@ -1716,13 +1569,6 @@ a {
   margin-bottom: 2rem;
 }
 
-.footer-mid__brand {
-  font-family: var(--font-display);
-  font-size: 1.125rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
 .footer-mid__links {
   display: flex;
   flex-wrap: wrap;
@@ -1739,30 +1585,6 @@ a {
 
 .footer-mid__links a:hover {
   color: var(--color-rose-gold-500);
-}
-
-.footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  padding-top: 1.25rem;
-  font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.65);
-}
-
-.social-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
-  transition: background-color var(--transition-base);
-}
-
-.social-link:hover {
-  background-color: var(--color-rose-gold-500);
-  color: var(--color-navy-950);
 }
 
 /* --------------------------------------------------------------------------
@@ -1788,15 +1610,6 @@ a {
   }
   100% {
     background-position: 0% 50%;
-  }
-}
-
-@keyframes cardSheen {
-  0% {
-    transform: translateX(-140%) rotate(22deg);
-  }
-  35%, 100% {
-    transform: translateX(240%) rotate(22deg);
   }
 }
 
@@ -1862,19 +1675,6 @@ a {
   left: 130%;
 }
 
-/* JCB Card Holographic Sheen */
-.savy-card::after {
-  content: '';
-  position: absolute;
-  top: -40%;
-  left: -50%;
-  width: 45%;
-  height: 180%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
-  animation: cardSheen 5.5s ease-in-out infinite;
-  pointer-events: none;
-}
-
 /* Scroll-Triggered Reveal States */
 [data-animate] {
   opacity: 0;
@@ -1923,8 +1723,7 @@ a {
 @media (prefers-reduced-motion: reduce) {
   .hero-section__bg,
   .hero-reveal,
-  .text-shimmer,
-  .savy-card::after {
+  .text-shimmer {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;
@@ -1972,8 +1771,7 @@ a {
   color: var(--color-rose-gold-500);
 }
 
-[data-theme="dark"] .restaurant-card__tag,
-[data-theme="dark"] .step-item__num {
+[data-theme="dark"] .restaurant-card__tag {
   background-color: var(--color-ice-100);
   color: var(--color-rose-gold-500);
 }
@@ -2043,22 +1841,8 @@ a {
   color: var(--color-text-muted);
 }
 
-[data-theme="dark"] .concierge-brand-box .fs-3,
 [data-theme="dark"] .concierge-brand-box .fs-5 {
   color: var(--color-text-primary) !important;
-}
-
-[data-theme="dark"] .concierge-watermark {
-  color: rgba(124, 192, 255, 0.07);
-}
-
-[data-theme="dark"] .modal-content {
-  background-color: var(--color-bg-pearl);
-  color: var(--color-text-primary);
-}
-
-[data-theme="dark"] .modal-content .btn-close {
-  filter: invert(1) grayscale(100%) brightness(200%);
 }
 
 [data-theme="dark"] .btn-rose-gold,
@@ -2117,59 +1901,6 @@ a {
 
 [data-theme="dark"] .section-coin-watermark {
   color: rgba(214, 161, 149, 0.05);
-}
-
-.btn-directory-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  padding: 0.15rem 0.6rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--color-rose-gold-500);
-  background: transparent;
-  color: var(--color-rose-gold-500);
-  font-size: 0.72rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background-color var(--transition-base), color var(--transition-base);
-}
-
-.btn-directory-pill:hover {
-  background-color: var(--color-navy-700);
-  color: #ffffff;
-}
-
-[data-theme="dark"] .btn-directory-pill {
-  border-color: var(--color-rose-gold-500);
-  color: var(--color-rose-gold-500);
-}
-
-[data-theme="dark"] .btn-directory-pill:hover {
-  background-color: var(--color-rose-gold-500);
-  color: var(--color-navy-950);
-}
-
-/* Footer Eligibility Box (matching vietinbankpremium.vn) */
-.footer-eligibility-box {
-  max-width: 780px;
-  margin: 0 auto 1.75rem;
-  padding: 1rem 1.5rem;
-  border: 1px solid var(--color-border-glass);
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.04);
-  text-align: center;
-}
-
-.footer-eligibility-box p {
-  margin-bottom: 0.25rem;
-  font-size: 0.84375rem;
-  color: rgba(255, 255, 255, 0.9);
-}
-
-.footer-eligibility-box p:last-child {
-  margin-bottom: 0;
-  color: var(--color-rose-gold-500);
-  font-weight: 600;
 }
 
 .footer-social-circle {
