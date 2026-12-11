@@ -1405,7 +1405,7 @@ a {
   text-transform: uppercase;
   text-align: center;
   color: var(--color-rose-gold-500);
-  margin-bottom: 1rem;
+  margin-bottom: 24px;
 }
 
 .contact-form-tabs {
@@ -1437,9 +1437,15 @@ a {
 }
 
 .contact-card--form .contact-form .form-label {
+  display: block;
   color: #ffffff;
   font-weight: 500;
   font-size: 0.875rem;
+  margin-bottom: 4px;
+}
+
+.contact-card--form .ds-grid {
+  gap: 12px;
 }
 
 .contact-card--form .contact-form .form-control,
@@ -1493,11 +1499,11 @@ a {
 
 .contact-card--form .contact-card__heading {
   color: var(--color-rose-gold-500);
-  margin-bottom: var(--bs-gutter-y);
+  margin-bottom: 12px;
 }
 
 .contact-card--form hr {
-  margin: var(--bs-gutter-y) 0;
+  margin: 24px 0;
   border-color: var(--color-border-subtle);
   opacity: 1;
 }
