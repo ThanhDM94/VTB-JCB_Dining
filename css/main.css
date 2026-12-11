@@ -50,6 +50,10 @@ a {
 .ds-col-half,
 .ds-col-third,
 .ds-col-quarter,
+.ds-col-hero-title,
+.ds-col-hero-content,
+.ds-col-steps-media,
+.ds-col-steps-content,
 .ds-col-faq-main,
 .ds-col-faq-side,
 .ds-col-terms-main,
@@ -64,7 +68,11 @@ a {
 @media (min-width: 768px) {
   .ds-col-half,
   .ds-col-third,
-  .ds-col-quarter {
+  .ds-col-quarter,
+  .ds-col-hero-title,
+  .ds-col-hero-content,
+  .ds-col-steps-media,
+  .ds-col-steps-content {
     grid-column: span 4; /* Tablet 8-grid: 2 columns */
   }
   .ds-col-faq-main,
@@ -95,29 +103,41 @@ a {
   .ds-col-quarter {
     grid-column: span 3; /* Desktop 12-grid: 4 columns */
   }
+  .ds-col-hero-title {
+    grid-column: 1 / span 5; /* Hero Title: 5 columns */
+  }
+  .ds-col-hero-content {
+    grid-column: 9 / span 4; /* Hero Content: 4 columns */
+  }
+  .ds-col-steps-media {
+    grid-column: 1 / span 5; /* Steps Image: 5 columns */
+  }
+  .ds-col-steps-content {
+    grid-column: 8 / span 5; /* Steps Content: 5 columns */
+  }
   .ds-col-faq-main {
-    grid-column: span 8; /* Desktop 12-grid: 8/12 */
+    grid-column: 1 / span 5; /* FAQ Content: 5 columns */
   }
   .ds-col-faq-side {
-    grid-column: span 4; /* Desktop 12-grid: 4/12 */
+    grid-column: 9 / span 4; /* FAQ Card: 4 columns */
   }
   .ds-col-terms-main {
-    grid-column: span 9; /* Desktop 12-grid: 9/12 */
+    grid-column: 1 / span 5; /* Terms Content: 5 columns */
   }
   .ds-col-terms-cta {
-    grid-column: span 3; /* Desktop 12-grid: 3/12 */
+    grid-column: 10 / span 3; /* Terms CTA: 3 columns */
   }
   .ds-col-footer-left {
-    grid-column: span 7; /* Desktop 12-grid: 7/12 */
+    grid-column: 1 / span 5; /* Footer Left: 5 columns */
   }
   .ds-col-footer-right {
-    grid-column: span 5; /* Desktop 12-grid: 5/12 */
+    grid-column: 8 / span 5; /* Footer Right: 5 columns */
   }
   .ds-col-linkcare-text {
-    grid-column: span 10; /* Desktop 12-grid: 10/12 */
+    grid-column: 1 / span 4; /* LinkCare Copy: 4 columns */
   }
   .ds-col-linkcare-social {
-    grid-column: span 2; /* Desktop 12-grid: 2/12 */
+    grid-column: 11 / span 2; /* LinkCare Social: 2 columns */
   }
 }
 
