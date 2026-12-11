@@ -1574,6 +1574,10 @@ a {
   padding: 0.5rem 0 0;
 }
 
+.contact-card--right .concierge-brand-box .ds-grid {
+  gap: 12px;
+}
+
 .contact-card--right .concierge-title {
   color: #ffffff !important;
 }
