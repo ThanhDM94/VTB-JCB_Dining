@@ -2159,8 +2159,8 @@ a {
 }
 
 .footer-social-circle img {
-  width: 34px;
-  height: 34px;
+  width: 24px;
+  height: 24px;
   object-fit: contain;
   filter: brightness(0) invert(1);
   transition: filter var(--transition-base);
