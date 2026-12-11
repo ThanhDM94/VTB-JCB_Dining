@@ -1493,11 +1493,18 @@ a {
 
 .contact-card--form .contact-card__heading {
   color: var(--color-rose-gold-500);
+  margin-bottom: var(--bs-gutter-y);
+}
+
+.contact-card--form hr {
+  margin: var(--bs-gutter-y) 0;
+  border-color: var(--color-border-subtle);
+  opacity: 1;
 }
 
 .contact-card--form .info-tile {
   background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  border: 1px solid var(--color-border-subtle);
 }
 
 .contact-card--form .info-tile__label {
@@ -1514,7 +1521,7 @@ a {
   background-size: cover;
   background-position: center;
   min-height: 460px;
-  border-color: var(--color-border-subtle);
+  border: 1px solid var(--color-border-subtle);
 }
 
 .contact-card--right::before {
@@ -1551,7 +1558,7 @@ a {
 
 .contact-card--right .info-tile {
   background-color: rgba(255, 255, 255, 0.12);
-  border: 1px solid var(--color-border-glass);
+  border: 1px solid var(--color-border-subtle);
   backdrop-filter: var(--blur-glass);
 }
 
