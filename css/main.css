@@ -104,7 +104,7 @@ a {
     grid-column: span 3; /* Desktop 12-grid: 4 columns */
   }
   .ds-col-hero-title {
-    grid-column: 1 / span 4; /* Hero Title: 4 columns */
+    grid-column: 1 / span 5; /* Hero Title: 5 columns */
   }
   .ds-col-hero-content {
     grid-column: 7 / span 6; /* Hero Content: 6 columns */
@@ -134,7 +134,7 @@ a {
     grid-column: 8 / span 5; /* Footer Right: 5 columns */
   }
   .ds-col-linkcare-text {
-    grid-column: 1 / span 6; /* LinkCare Copy: 6 columns */
+    grid-column: 1 / span 8; /* LinkCare Copy: 8 columns */
   }
   .ds-col-linkcare-social {
     grid-column: 11 / span 2; /* LinkCare Social: 2 columns */
