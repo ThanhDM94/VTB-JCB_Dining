@@ -2148,8 +2148,8 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   border: 0;
   background: transparent;
@@ -2159,8 +2159,8 @@ a {
 }
 
 .footer-social-circle img {
-  width: 20px;
-  height: 20px;
+  width: 36px;
+  height: 36px;
   object-fit: contain;
   filter: brightness(0) invert(1);
   transition: filter var(--transition-base);
